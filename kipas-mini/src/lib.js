@@ -97,11 +97,11 @@ export function fan({body='#3a3a3d',head='#141416',txt='#8f8fae'}={}){
 }
 /* pegang kipas: tapak tangan -> badan kipas, muncung ke arah sasaran */
 const v1=new T.Vector3(),v2=new T.Vector3();
-export function hold(f,h,side,target,scale=.62,roll=0){h.updateWorldMatrix(true,true);(side==='L'?h.AL:h.AR).h.getWorldPosition(v1);f.position.copy(v1);f.scale.setScalar(scale);v2.copy(target);f.up.set(0,1,0);f.lookAt(v2);f.rotateZ(roll)}
+export function hold(f,h,side,target,scale=.62,roll=0){h.updateWorldMatrix(true,true);(side==='L'?h.AL:h.AR).h.getWorldPosition(v1);f.position.copy(v1);f.scale.setScalar(scale);v2.copy(target);v2.y-=.62*scale;f.up.set(0,1,0);f.lookAt(v2);f.rotateZ(roll)}
 export const headPos=(h,dy=.38)=>{h.updateWorldMatrix(true,true);return h.head.localToWorld(new T.Vector3(0,dy,0))};
 
 /* ---------- FX ---------- */
-export function wind(n=22,color='#d9f4ff'){const g=G();g.it=[];for(let i=0;i<n;i++){const m=mesh(new T.CapsuleGeometry(.5,1,4,8),new T.MeshBasicMaterial({color:i%3?color:'#7fd4ff',transparent:true,depthWrite:false}),0,0,0,false);m.geometry.rotateX(Math.PI/2);g.add(m);g.it.push(m)}
+export function wind(n=22,color='#d9f4ff',front=false){const g=G();g.it=[];for(let i=0;i<n;i++){const m=mesh(new T.CapsuleGeometry(.5,1,4,8),new T.MeshBasicMaterial({color:i%3?color:'#7fd4ff',transparent:true,depthWrite:false,depthTest:!front}),0,0,0,false);m.renderOrder=front?5:0;m.geometry.rotateX(Math.PI/2);g.add(m);g.it.push(m)}
   // meniup sepanjang +z tempatan
   g.blow=(t,len,r0,r1,k=1,sp=2.2,th=.03)=>{g.visible=k>.01;g.it.forEach((m,i)=>{const p=(t*sp*(.8+hash(i)*.4)+hash(i+50))%1,a=hash(i+7)*6.283+p*1.2,q=Math.sqrt(hash(i+21)),r=lerp(r0,r1,p)*q,l=len*(.08+.14*hash(i+2));m.position.set(Math.cos(a)*r,Math.sin(a)*r,p*len);m.scale.set(th,th,l*.6);m.material.opacity=k*.85*Math.sin(p*3.14)})};return g}
 export function heat(n=5,w=2,color='#ff5a2a'){const g=G();g.it=[];for(let i=0;i<n;i++){const p=[];for(let j=0;j<=10;j++)p.push([Math.sin(j*1.25)*.07,j*.085,0]);const m=tube(p,.024,new T.MeshBasicMaterial({color,transparent:true}),40);m.castShadow=m.receiveShadow=false;m.position.x=(i/(n-1||1)-.5)*w;g.add(m);g.it.push(m)}
