@@ -10,7 +10,7 @@ const shots=[];const shot=(a,b,u,wipe)=>shots.push({a,b,u,wipe});
 const holdFan=(f=1,t=0,r=0,s=.78)=>()=>at(0,0,1,r,()=>fanSide(s,{t}));
 
 /* 1. HOOK */
-shot(0,st('harihari'),t=>{const a=W('hook',5),b=W('hook',9),c=3.3,k=eo(rg(t,0,a)),z=E(t,a-.1,a+.35),o=E(t,b-.25,b+.25);
+shot(0,st('harihari'),t=>{const a=W('hook',5),b=W('hook',9),c=Ls.hook.end+.05,k=eo(rg(t,0,a)),z=E(t,a-.1,a+.35),o=E(t,b-.25,b+.25);
   cam(540,lerp(960,lerp(900,960,o),z),lerp(1,lerp(1.22,1.0,o),z)*(1+.05*rg(t,0,a)),0,()=>{street(t,{off:3});
     sun(905+Math.sin(t*2)*8,300+Math.sin(t*3)*10,.92,t);if(t>a&&t<b-.1)speed(540,900,520,t,'#ffffff',.85*(1-rg(t,b-.4,b-.1)));
     const p=eo(rg(t,a,b+.8));al(.95,()=>sh(el(540,FY+14,20+400*p,4+66*p),'#6fd0f7',9*Math.min(1,p*3),()=>{X.fillStyle='#b6ebff';X.fill(el(430,FY,120*p,16*p))}));
