@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>Kipas mini</title>
+<style>
+@font-face{font-family:Baloo;font-weight:800;src:url(/node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2)}
+*{box-sizing:border-box}body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000;font-family:Baloo;font-weight:800;position:relative}
+canvas#c{position:absolute;inset:0}.o{position:absolute;left:0;top:0;transform-origin:50% 50%;will-change:transform}
+#cap{width:1080px;top:1235px;text-align:center;font-size:96px;line-height:1.05;color:#fff;-webkit-text-stroke:20px #14121d;paint-order:stroke fill;filter:drop-shadow(0 7px 0 #14121d)}
+#cap span{display:inline-block;margin:0 12px}#cap .on{color:#ffe23d}
+.tag{white-space:nowrap;border-radius:34px;padding:12px 40px 4px;font-size:72px;line-height:1.2;border:9px solid #14121d;box-shadow:0 10px 0 #14121d}
+#badge{width:190px;height:190px}
+#flash{inset:0;background:#fff;opacity:0}
+#card{width:760px;background:#fff;border:9px solid #14121d;border-radius:44px;box-shadow:0 14px 0 #14121d;overflow:hidden;display:flex;height:470px}
+#card img{height:100%;object-fit:cover}#card img:nth-child(1){width:290px}#card img:nth-child(2){width:460px}
+#stamp div{position:absolute;white-space:nowrap}
+#note{width:1080px;top:1352px;text-align:center;font-size:36px;color:#fff;-webkit-text-stroke:10px #14121d;paint-order:stroke fill}
+</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="flash" class="o"></div>
+<div id="tag" class="o tag"></div><div id="tag2" class="o tag"></div>
+<div id="card" class="o"><img src="/assets/produk.jpg"><img src="/assets/warna.jpg"></div>
+<svg id="arrow" class="o" width="190" height="230" viewBox="0 0 190 230"><path d="M65 12h60v105h50L95 215 15 117h50z" fill="#ffd21f" stroke="#14121d" stroke-width="12" stroke-linejoin="round"/></svg>
+<div id="stamp" class="o"><div id="s1" class="tag" style="background:#fff;color:#8a8a96;font-size:104px">KEMAHUAN<i id="sl" style="position:absolute;left:20px;top:50%;height:16px;background:#ff3b4a;border-radius:9px"></i></div><div id="s2" class="tag" style="background:#19c26b;color:#fff;font-size:128px">KEPERLUAN</div></div>
+<div id="badge" class="o"></div><div id="note" class="o"></div><div id="cap" class="o"></div>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module" src="/src/scenes.js"></script>

@@ -1,0 +1,20 @@
+{"voice":"ms-MY-OsmanNeural","rate":"+14%","lines":[
+{"id":"hook","gap":0.25,"text":"Baru lima minit keluar rumah, baju dah basah macam lepas mandi?"},
+{"id":"harihari","gap":0.25,"text":"Kat Malaysia ni, panas bukan musim. Panas tu hari-hari."},
+{"id":"bas","gap":0.12,"text":"Tunggu bas, berpeluh."},
+{"id":"tren","gap":0.25,"text":"Naik tren, lagi berpeluh."},
+{"id":"tangan","gap":0.25,"text":"Kipas guna tangan? Makin laju korang kipas, makin penat."},
+{"id":"pikul","gap":0.3,"text":"Kipas rumah pulak, takkan nak pikul pergi kerja!"},
+{"id":"sains1","gap":0.15,"text":"Sebenarnya, badan kita sejuk bila peluh mengering."},
+{"id":"sains2","gap":0.25,"text":"Tapi kalau takde angin, peluh tu melekat je."},
+{"id":"reveal","gap":0.25,"text":"Sebab tu korang perlukan angin, yang ikut korang ke mana-mana."},
+{"id":"poket","gap":0.2,"text":"Kipas mini turbo ni kecik je, masuk poket pun muat."},
+{"id":"angin","gap":0.2,"text":"Tapi angin dia laju, sampai sembilan meter sesaat!"},
+{"id":"tahap","gap":0.2,"text":"Ada seratus tahap kelajuan, tekan je ikut selera."},
+{"id":"bateri","gap":0.25,"text":"Bateri pulak, boleh tahan sampai dua belas jam."},
+{"id":"settle","gap":0.3,"text":"Tunggu bas, pergi pasar, blackout tengah malam, semua settle."},
+{"id":"payung","gap":0.12,"text":"Hujan, korang bawak payung."},
+{"id":"panas","gap":0.25,"text":"Panas, korang bawak kipas ni."},
+{"id":"perlu","gap":0.3,"text":"Ini bukan kemahuan. Ini keperluan."},
+{"id":"cta","gap":1.1,"text":"Tekan beg kuning kat bawah, sebelum korang pulak yang cair!"}
+]}
