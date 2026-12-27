@@ -1,0 +1,5 @@
+node_modules/
+audio/*.wav
+out/
+__pycache__/
+assets/iklan-penjual.jpg
