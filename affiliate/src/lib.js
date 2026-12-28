@@ -49,7 +49,7 @@ export function hero(o){const{x,y,s=1,flip=1,turn=0,lean=0,tilt=0,head=[0,0],mou
     const w=Math.sin(t*26)*10*Math.abs(blow),b=blow*95;
     if(style===1){sh('M-190-560C-214-720-120-812 0-812S214-720 190-560C186-500 206-470 176-452C160-560 140-640 60-664C0-640-110-650-150-600C-160-540-160-480-176-452C-206-470-186-500-190-560Z',hair,9)}
     else{sh(`M-176-596C-196-700-150-776-92-790Q${-96+b*1.1} ${-846+w} ${-40+b} ${-832+w}Q${-22+b} ${-882-w} ${34+b} ${-846-w}Q${74+b} ${-880+w} ${98+b} ${-816+w}C160-780 192-700 176-596C160-640 150-668 118-686C60-650-60-650-112-684C-150-664-162-636-176-596Z`,hair,9,()=>{X.fillStyle=mix(hair,'#8a7bd0',.35);X.fill(P('M-120-742Q-60-790 20-786Q-50-764-100-716Z'))})}
-    if(o.bud)for(const sx of[-1,1]){const bx=sx*170-turn*22;sh(rr(bx-11,-590,22,66,11),'#fff',7);sh(el(bx,-590,23,25),'#fff',7,()=>{X.fillStyle='#d5dbf2';X.fill(el(bx+8,-582,18))})}
+    if(o.bud)for(const sx of[-1,1]){const bx=sx*170-turn*22;const bc=o.bud===2?'#34363f':'#fff';sh(rr(bx-11,-590,22,66,11),bc,7);sh(el(bx,-590,23,25),bc,7,()=>{X.fillStyle=o.bud===2?'#1d1e25':'#d5dbf2';X.fill(el(bx+8,-582,18))})}
     /* muka */
     const bl=((t*.42+.2)%1)>.955&&eye==='open';
     for(const sx of[-1,1]){const ex=sx*66+f,ey=-588;if(eye==='happy'||bl)ln(`M${ex-28} ${ey+(bl?0:10)}Q${ex} ${ey+(bl?14:-30)} ${ex+28} ${ey+(bl?0:10)}`,INK,11);

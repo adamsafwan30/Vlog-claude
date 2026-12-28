@@ -4,7 +4,7 @@ const {X,INK,cl,lerp,rg,eo,back,S,E,at,sh,rr,el,ln,txt,tag,badge,hero,rays,confe
 await document.fonts.load('800 90px Baloo');
 const V='/videos/'+window.VID;
 export const TM=await(await fetch(V+'/timing.json')).json();export const Ls=Object.fromEntries(TM.lines.map(l=>[l.id,l]));
-export const W=(id,i)=>Ls[id].words[i].s,st=id=>Ls[id].start-.1,end=TM.total,P=d=>new Path2D(d);
+export const W=(id,i)=>Ls[id].words[i].s,st=id=>typeof id==='number'?id:Ls[id].start-.1,end=TM.total,P=d=>new Path2D(d);
 export const cam=(cx,cy,z,r,f)=>{X.save();X.translate(540,960);X.scale(z,z);if(r)X.rotate(r);X.translate(-cx,-cy);f();X.restore()};
 const shots=[];export const shot=(a,b,u,wipe)=>shots.push({a,b,u,wipe});
 /* gambar produk sebenar: letak videos/<id>/produk.png (atau .jpg). Kalau tiada, kad kosong bertanda dilukis */

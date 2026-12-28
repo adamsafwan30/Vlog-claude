@@ -2,9 +2,9 @@
 | id | produk | status |
 |---|---|---|
 | galaksi | projektor galaksi | siap dengan gambar produk sebenar (ayat "pancar bintang" disenyapkan: listing tunjuk projektor slaid) |
-| earbud | Baseus Bowie 30 | draf siap, tunggu gambar produk sebenar |
+| earbud | Soundcore R60i NC (ganti Baseus Bowie 30) | siap edit, gambar rasmi soundcore; nama Baseus disenyapkan dalam suara |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
-| charger | charger 120W + kabel 4-dalam-1 | babak siap, tunggu suara + gambar |
+| charger | charger 120W + kabel 4-dalam-1 | dibatalkan: listing tak dijumpai |
 
 - `npm i`, kemudian `./build.sh <id>`. `./build.sh <id> render` kalau audio dah ada.
 - Gambar produk: letak `videos/<id>/produk.png` (atau `.jpg`); kad kosong terus diganti.
