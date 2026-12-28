@@ -1,0 +1,8 @@
+for i in["siapa","contoh","kabel","bahasa","semak","produk","cta"]:add(sfx,whoosh(),S(i)-.1,.5)
+add(sfx,pop(700),W("hook",3),.5);add(sfx,buzz(),W("hook",5),.12);add(sfx,buzz(),W("siapa",2),.14);add(sfx,whoosh(.22),W("siapa",5)-.15,.4);add(sfx,pop(),W("siapa",7),.4)
+for k in(2,6,9):add(sfx,pop(420+k*40),W("contoh",k),.4)
+add(sfx,ding(),W("kabel",3),.18);add(sfx,buzz(),W("kabel",7),.14);add(sfx,pop(520),W("bahasa",3),.4);add(sfx,pop(420),W("bahasa",3)+.35,.4);add(sfx,buzz(),W("bahasa",9),.13)
+add(sfx,pop(),W("semak",6),.4);add(sfx,whoosh(.22),W("semak",10)-.15,.4);add(sfx,thud(),W("semak",11),.5);add(sfx,ding(),W("semak",16),.18);add(sfx,buzz(),W("semak",16)+.3,.1)
+add(sfx,pop(),W("produk",4),.4)
+for k in range(4):add(sfx,pop(520+k*90),W("produk",10)+k*.13,.35)
+add(sfx,pop(),W("cta",4),.35);add(sfx,ding(),W("cta",6),.18)

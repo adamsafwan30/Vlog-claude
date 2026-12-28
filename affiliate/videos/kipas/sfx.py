@@ -1,0 +1,7 @@
+for i in["gerak","peluh","petua","lubang","had","produk","cta"]:add(sfx,whoosh(),S(i)-.1,.5)
+add(sfx,air(W("hook",3),500,3000),0,.2);add(sfx,pop(),W("hook",3),.4);add(sfx,buzz(),W("hook",4),.12)
+add(sfx,air(1.6),W("gerak",1),.18);add(sfx,ding(),W("gerak",8),.18);add(sfx,air(2.4),W("peluh",1),.25)
+for k in range(7):add(sfx,pop(520+k*45),W("peluh",9)+k*.14,.25)
+add(sfx,ding(),W("peluh",12),.18);add(sfx,splat(),W("petua",4),.4);add(sfx,air(1.2),W("petua",9),.25);add(sfx,ding(),W("petua",11),.18)
+add(sfx,thud(),W("lubang",3),.6);add(sfx,buzz(),W("lubang",4),.14);add(sfx,buzz(),W("had",9),.13);add(sfx,whoosh(.22),W("had",11)-.15,.4);add(sfx,ding(),W("had",16),.18)
+add(sfx,whoosh(.22),W("produk",7)-.15,.4);add(sfx,pop(),W("produk",12),.4);add(sfx,pop(),W("cta",1),.35);add(sfx,ding(),W("cta",4),.18)
