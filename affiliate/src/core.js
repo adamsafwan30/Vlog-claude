@@ -9,7 +9,8 @@ export const cam=(cx,cy,z,r,f)=>{X.save();X.translate(540,960);X.scale(z,z);if(r
 const shots=[];export const shot=(a,b,u,wipe)=>shots.push({a,b,u,wipe});
 /* gambar produk sebenar: letak videos/<id>/produk.png (atau .jpg). Kalau tiada, kad kosong bertanda dilukis */
 let IM=null;for(const n of['produk.png','produk.jpg']){const r=await fetch(V+'/'+n);if(r.ok){IM=await createImageBitmap(await r.blob());break}}
-export function produk(x,y,w,h,k=1,r=0){if(k<=.01)return;at(x,y,k,r,()=>{X.fillStyle=INK;X.fill(rr(-w/2-12,-h/2-12,w+24,h+44,60));sh(rr(-w/2,-h/2,w,h,50),'#ffffff',10);if(IM){const s=Math.min((w-50)/IM.width,(h-50)/IM.height);X.drawImage(IM,-IM.width*s/2,-IM.height*s/2,IM.width*s,IM.height*s)}
+export const foto=()=>IM;let KAD='#ffffff';export const kad=c=>{KAD=c};
+export function produk(x,y,w,h,k=1,r=0){if(k<=.01)return;at(x,y,k,r,()=>{X.fillStyle=INK;X.fill(rr(-w/2-12,-h/2-12,w+24,h+44,60));sh(rr(-w/2,-h/2,w,h,50),IM?KAD:'#ffffff',10);if(IM){const s=Math.min((w-50)/IM.width,(h-50)/IM.height);X.drawImage(IM,-IM.width*s/2,-IM.height*s/2,IM.width*s,IM.height*s)}
   else{X.setLineDash([34,26]);ln(rr(-w/2+34,-h/2+34,w-68,h-68,34),'#b7b3cc',9);X.setLineDash([]);const z=Math.min(w,h)/620;at(0,-90*z,z,0,()=>{sh(rr(-120,-70,240,170,30),'#e6e3f2',10,0,'#8f8aad');sh(rr(-46,-104,92,44,12),'#e6e3f2',10,0,'#8f8aad');sh(el(0,16,52),'#fff',10,0,'#8f8aad')});txt('GAMBAR PRODUK',0,90*z,62*z,'#8f8aad');txt('SEBENAR DI SINI',0,156*z,62*z,'#8f8aad')}})}
 export const note=(s,y=1800)=>{X.font='800 34px Baloo';X.textAlign='center';X.textBaseline='middle';X.lineWidth=9;X.lineJoin='round';X.strokeStyle=INK;X.strokeText(s,540,y);X.fillStyle='#fff';X.fillText(s,540,y)};
 export const save=(t,a)=>{const s=S(t,a,.3);if(s>0)at(930,1600,s*(1+.06*Math.sin(t*9)),0,()=>{sh('M-62-100H62Q74-100 74-88V104L0 46L-74 104V-88Q-74-100-62-100Z','#ffd21f',12);txt('SIMPAN',0,-26,34,INK)})};

@@ -1,7 +1,7 @@
 # Video affiliate 9:16 (2D, suara Shahrul)
 | id | produk | status |
 |---|---|---|
-| galaksi | projektor galaksi | draf siap, tunggu gambar produk sebenar |
+| galaksi | projektor galaksi | siap dengan gambar produk sebenar (ayat "pancar bintang" disenyapkan: listing tunjuk projektor slaid) |
 | earbud | Baseus Bowie 30 | draf siap, tunggu gambar produk sebenar |
 | kipas | kipas turbo mini | babak siap, tunggu suara + gambar |
 | charger | charger 120W + kabel 4-dalam-1 | babak siap, tunggu suara + gambar |
