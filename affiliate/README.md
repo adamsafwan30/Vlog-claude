@@ -2,7 +2,7 @@
 | id | produk | status |
 |---|---|---|
 | galaksi | projektor galaksi | siap dengan gambar produk sebenar (ayat "pancar bintang" disenyapkan: listing tunjuk projektor slaid) |
-| earbud | Soundcore R60i NC (ganti Baseus Bowie 30) | siap edit, gambar rasmi soundcore; nama Baseus disenyapkan dalam suara |
+| earbud | Soundcore R60i NC (ganti Baseus Bowie 30) | siap edit, gambar rasmi soundcore; ayat nama produk dijana semula dan disambung (`videos/earbud/sambung.py`) |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
 | charger | charger 120W + kabel 4-dalam-1 | dibatalkan: listing tak dijumpai |
 

@@ -42,7 +42,7 @@ shot(st('lintas'),PR,(t,l)=>{const a=W('lintas',4)-.05,k=E(t,a+.1,a+.35);cam(540
   hero({x:400,y:1560,s:1.05,t,bud:2,mouth:k>.5?'smile':'flat',eye:'open',look:[1,0],turn:.4,brow:k>.5?.2:-.2,L:[-170,-240],R:t>a-.15?[160,-590]:[175,-240],rb:t>a-.15?1:-1})});
   const q=S(t,a-.1,.3);if(q>0)at(540,480,q,-.02,()=>{X.fillStyle=INK;X.fill(rr(-330,-92,660,206,103));sh(rr(-322,-100,644,190,95),k>.5?'#b9bfd2':'#1cc46d',10);sh(el(lerp(224,-224,k),-5,76),'#fff',9);txt(k>.5?'ANC OFF':'ANC ON',lerp(-70,70,k),-6,100,'#fff')});badge('v',930,480+190,S(t,W('lintas',6)))},1);
 /* 8 produk */
-shot(PR,st('cta'),(t,l)=>{rays('#2b3f8f','#3650b0',t,540,760);produk(540,790,620,780,S(l,.1,.35),Math.sin(t*2)*.012);confetti(540,780,l-.2);tag('SOUNDCORE R60i NC',540,300,92,'#ffe23d',INK,S(l,.3,.3),-.03);tag('ANC HINGGA 52dB',640,1130,76,'#1cc46d','#fff',S(t,W('produk',5)-.1,.3),.04);note('Ikut spesifikasi soundcore',1420)},1);
+shot(PR,st('cta'),(t,l)=>{rays('#2b3f8f','#3650b0',t,540,760);produk(540,790,620,780,S(l,.1,.35),Math.sin(t*2)*.012);confetti(540,780,l-.2);tag('SOUNDCORE R60i NC',540,300,92,'#ffe23d',INK,S(l,.3,.3),-.03);tag('ANC HINGGA 52dB',640,1130,76,'#1cc46d','#fff',S(t,W('produk',8)-.1,.3),.04);note('Ikut spesifikasi soundcore',1420)},1);
 /* 9 cta */
 shot(st('cta'),end+1,(t,l)=>{rays('#ee4d2d','#f7633f',t,540,800);produk(540,770,560,740,S(l,.1,.35),Math.sin(t*2)*.015);tag('SEMAK HARGA SEMASA',540,300,86,'#ffe23d',INK,S(t,W('cta',4)-.05,.3),-.03);hero({x:540,y:1745,s:.47,t,bud:2,mouth:'grin',eye:'happy',L:[-205,-560+Math.sin(t*10)*22],R:[205,-560-Math.sin(t*10)*22],lb:-1,rb:1});arrow(t,W('cta',1)-.05);save(t,W('cta',7)-.05)},1);
 mula();
