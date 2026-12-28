@@ -3,7 +3,7 @@
 |---|---|---|
 | galaksi | projektor galaksi | siap dengan gambar produk sebenar (ayat "pancar bintang" disenyapkan: listing tunjuk projektor slaid) |
 | earbud | Baseus Bowie 30 | draf siap, tunggu gambar produk sebenar |
-| kipas | kipas turbo mini | babak siap, tunggu suara + gambar |
+| kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
 | charger | charger 120W + kabel 4-dalam-1 | babak siap, tunggu suara + gambar |
 
 - `npm i`, kemudian `./build.sh <id>`. `./build.sh <id> render` kalau audio dah ada.
