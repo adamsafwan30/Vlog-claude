@@ -1,0 +1,10 @@
+hook|Kenapa 0.133 karakter 0.48 kau 0.88 jalan 1.08 sendiri, 1.36 padahal 2.16 kau 2.72 tak 2.96 sentuh 3.2 pun? 3.64|3.84
+drift|Ni 4.52 namanya 4.64 stick 5.2 drift. 5.44|6.16
+haus|Joystick 6.4 biasa 6.96 ada 7.44 bahagian 7.68 yang 8.08 bergesel. 8.24 Lama-lama 9.2 haus, 9.96 terus 10.52 salah 10.8 baca. 11|11.56
+uji|Nak 11.76 test? 11.92 Lepaskan 12.64 joystick, 13.12 buka 13.88 tetapan, 14.16 tengok 14.96 titik 15.28 tu 15.52 gerak 15.68 tak. 15.96|16.32
+dead|Kalau 16.48 gerak 16.72 sikit, 17.093 cuba 17.56 besarkan 17.88 deadzone 18.32 dulu. 18.827|19.24
+hall|Joystick 19.44 Hall 19.92 effect 20.08 pula 20.4 guna 20.8 magnet. 21.04 Tak 21.72 bergesel, 21.92 jadi 22.64 kurang 22.88 risiko 23.2 haus. 23.76|24.16
+produk|GameSir 24.592 Nova 24.8 2 25.12 Lite 25.36 ni 25.6 guna 25.84 Hall 26.2 effect. 26.4|27.04
+main|Boleh 27.08 main 27.4 dekat 27.56 PC, 27.84 Switch, 28.64 Android, 29.28 dan 29.92 iOS. 30.08|30.96
+semak|Tapi 31.067 semak 31.44 dulu, 31.867 game 32.44 kau 32.6 support 32.96 controller 33.36 ke 33.68 tak. 33.813|34.24
+cta|Tekan 34.45 beg 34.64 kuning 34.76 untuk 35.12 tengok 35.413 harga, 35.8 dan 36.32 simpan 36.48 video 36.96 ni! 37.28|37.68

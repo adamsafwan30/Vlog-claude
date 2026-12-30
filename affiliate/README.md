@@ -3,10 +3,16 @@
 |---|---|---|
 | galaksi | projektor galaksi | siap dengan gambar produk sebenar (ayat "pancar bintang" disenyapkan: listing tunjuk projektor slaid) |
 | earbud | Soundcore R60i NC (ganti Baseus Bowie 30) | siap edit, gambar rasmi soundcore; ayat nama produk dijana semula dan disambung (`videos/earbud/sambung.py`) |
+| amru | Perfume Sejadah AMRU | siap edit |
+| gamesir | GameSir Nova 2 Lite | siap edit |
+| soarfly | power bank SOARFLY | siap edit; kapasiti tak disebut (tajuk listing 100000mAh, gambar 10000mAh) |
+| suratcinta | Surat Cinta Dari Tuhan | lukisan siap, tunggu suara (`timing.json` anggaran) |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
 | charger | charger 120W + kabel 4-dalam-1 | dibatalkan: listing tak dijumpai |
 
 - `npm i`, kemudian `./build.sh <id>`. `./build.sh <id> render` kalau audio dah ada.
+- `./semak.sh <id>`: bina dan semak (bingkai hitam/beku, kelantangan, transkrip).
+- `src/potong_listing.py`: potong gambar produk daripada gambar listing penjual.
 - Gambar produk: letak `videos/<id>/produk.png` (atau `.jpg`); kad kosong terus diganti.
 - `kipas` dan `charger`: `timing.json` cuma anggaran. Jana suara dari `skrip.txt`, simpan `suara.mp3`, tulis `kata.txt` (format sama macam video lain).
 - Tiada harga disebut. "120W" dan "kabel 4-dalam-1" datang dari nama produk, belum disahkan pada halaman produk.
