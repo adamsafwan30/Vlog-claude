@@ -16,3 +16,7 @@
 - Gambar produk: letak `videos/<id>/produk.png` (atau `.jpg`); kad kosong terus diganti.
 - `kipas` dan `charger`: `timing.json` cuma anggaran. Jana suara dari `skrip.txt`, simpan `suara.mp3`, tulis `kata.txt` (format sama macam video lain).
 - Tiada harga disebut. "120W" dan "kabel 4-dalam-1" datang dari nama produk, belum disahkan pada halaman produk.
+
+## Thumbnail
+
+`node thumbnail/jana.mjs [id ...]` (perlu `NODE_PATH=$(npm root -g)`) hasilkan `thumbnail/<id>.jpg`, 1080x1920. Tajuk, gambar dan susunan setiap satu ada dalam `thumbnail/thumb.js`. Teks dan produk duduk dalam y 240-1680 supaya tak terpotong bila grid profil papar 3:4.

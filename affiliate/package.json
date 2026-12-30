@@ -1,1 +1,1 @@
-{"name":"affiliate","private":true,"type":"module","dependencies":{"@fontsource/baloo-2":"^5.0.0"}}
+{"name":"affiliate","private":true,"type":"module","dependencies":{"@fontsource/baloo-2":"^5.0.0","@fontsource/poppins":"^6.0.0"}}
