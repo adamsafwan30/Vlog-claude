@@ -20,3 +20,5 @@
 ## Thumbnail
 
 `node thumbnail/jana.mjs [id ...]` (perlu `NODE_PATH=$(npm root -g)`) hasilkan `thumbnail/<id>.jpg`, 1080x1920. Tajuk, gambar dan susunan setiap satu ada dalam `thumbnail/thumb.js`. Teks dan produk duduk dalam y 240-1680 supaya tak terpotong bila grid profil papar 3:4.
+
+**Video baru: thumbnail mesti ada dalam video.** Tambah `<id>` dalam `thumb.js` dan gambar produk dalam `thumbnail/gambar/`; `build.sh` jana thumbnail dan jadikannya 0.5 saat pertama video (audio dan tempoh tak berubah). Tanpa reka bentuk thumbnail, bina akan berhenti. Lapan video pertama kekal dengan thumbnail berasingan (`"thumbnail":"asing"` dalam `info.json`).
