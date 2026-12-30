@@ -6,7 +6,7 @@
 | amru | Perfume Sejadah AMRU | siap edit |
 | gamesir | GameSir Nova 2 Lite | siap edit |
 | soarfly | power bank SOARFLY | siap edit; kapasiti tak disebut (tajuk listing 100000mAh, gambar 10000mAh) |
-| suratcinta | Surat Cinta Dari Tuhan | lukisan siap, tunggu suara (`timing.json` anggaran) |
+| suratcinta | Surat Cinta Dari Tuhan | siap edit |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
 | charger | charger 120W + kabel 4-dalam-1 | dibatalkan: listing tak dijumpai |
 
