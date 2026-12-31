@@ -10,8 +10,8 @@
 | kmtf05 | KEELAT Mini Turbo Fan KMTF05 | siap edit; angka 130000Pa dalam listing tak disebut (sedutan tak boleh lebih tekanan atmosfera) |
 | timi3c | MEOKO TIMI3C trimmer bulu hidung | siap edit |
 | kci03 | KEELAT KCI03 pam tayar | siap edit |
-| blanco | Blanco Fragrance Discovery Set | animasi siap, tunggu suara (`skrip_rancang.txt`) |
-| jam | GOOJODOQ jam pintar 1.39" | animasi siap, tunggu suara (`skrip_rancang.txt`) |
+| blanco | Blanco Fragrance Discovery Set | siap edit |
+| jam | GOOJODOQ jam pintar 1.39" | siap edit |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
 | charger | charger 120W + kabel 4-dalam-1 | dibatalkan: listing tak dijumpai |
 
