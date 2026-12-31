@@ -1,0 +1,9 @@
+hook 7
+satu 7
+selalu 8
+dua 9
+tiga 6
+model 6
+semak 8
+alas 10
+cta 10

@@ -1,0 +1,12 @@
+hook 9
+bahaya 7
+panas 8
+tanda 2
+satu 4
+dua 3
+tiga 3
+lap 7
+tukar 6
+produk 9
+semak 7
+cta 10
