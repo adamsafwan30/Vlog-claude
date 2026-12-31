@@ -29,3 +29,5 @@
 **Video baru: thumbnail mesti ada dalam video.** Tambah `<id>` dalam `thumb.js` dan gambar produk dalam `thumbnail/gambar/`; `build.sh` jana thumbnail dan jadikannya 0.5 saat pertama video (audio dan tempoh tak berubah). Tanpa reka bentuk thumbnail, bina akan berhenti. Lapan video pertama kekal dengan thumbnail berasingan (`"thumbnail":"asing"` dalam `info.json`).
 
 Video baru: `videos/<id>/babak.txt` (nama babak + bilangan perkataan) dan `ganti.txt` (ejaan paparan), kemudian `python3 src/ambil.py <id> <hasil.json>`. Lakonan kongsi dalam `src/lakon.js`.
+
+Suara dari luar (CapCut atau rakaman): `python3 src/jajar.py <id> <audio>` ganti langkah `ambil.py`; masa perkataan dicari sendiri (diuji pada 4 suara sedia ada: purata beza 0.05 hingga 0.08 saat).
