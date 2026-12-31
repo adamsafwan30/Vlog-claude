@@ -1,0 +1,12 @@
+hook 6
+habuk 7
+jangan 9
+cara 2
+satu 4
+dua 5
+tiga 5
+produk 8
+guna 8
+panas 5
+awas 6
+cta 10

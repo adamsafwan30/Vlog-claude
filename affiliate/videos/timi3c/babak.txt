@@ -1,0 +1,11 @@
+hook 6
+henti 2
+luka 10
+kerja 8
+trim 5
+satu 4
+dua 6
+tiga 4
+produk 12
+sembuh 7
+cta 10

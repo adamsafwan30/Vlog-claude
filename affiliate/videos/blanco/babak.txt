@@ -1,0 +1,12 @@
+hook 10
+ubah 4
+atas 5
+tengah 7
+cara 3
+satu 4
+dua 5
+tiga 6
+produk 7
+nama 6
+kulit 5
+cta 10

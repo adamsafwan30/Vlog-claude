@@ -1,0 +1,8 @@
+hook 7
+hilang 7
+minyak 7
+semak 7
+angka 11
+produk 14
+koyak 7
+cta 10

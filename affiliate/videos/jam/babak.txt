@@ -1,0 +1,10 @@
+hook 7
+elak 1
+uji 11
+lemah 7
+kekal 6
+okey 6
+tanggal 6
+produk 11
+panduan 8
+cta 10
