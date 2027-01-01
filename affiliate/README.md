@@ -12,6 +12,12 @@
 | kci03 | KEELAT KCI03 pam tayar | siap edit |
 | wipera | Wiper NAKAMICHI NRD10, versi A (kenapa kau perlu beli) | siap edit |
 | wiperb | Wiper NAKAMICHI NRD10, versi B (mula dengan masalah) | siap edit |
+| lipas | Ubat lipas kereta Rapid Killer, gaya kacip | siap edit |
+| kuaci | Kuaci Viral tanpa kulit, gaya kacip | siap edit |
+| kathwi | Wangian kereta KATHWI Mountain Forest, gaya review | siap edit |
+| niumo | Set pengecas NIUMO X9, gaya review | siap edit |
+| dompet | Dompet nipis LABER LEE, gaya educate | siap edit |
+| magnesium | Nature's Key Magnesium, gaya educate | siap edit |
 | blanco | Blanco Fragrance Discovery Set | siap edit |
 | jam | GOOJODOQ jam pintar 1.39" | siap edit |
 | kipas | kipas turbo mini | digugurkan: dah ada video `kipas-mini-2d` |
@@ -30,6 +36,8 @@
 
 **Video baru: thumbnail mesti ada dalam video.** Tambah `<id>` dalam `thumb.js` dan gambar produk dalam `thumbnail/gambar/`; `build.sh` jana thumbnail dan jadikannya 0.5 saat pertama video (audio dan tempoh tak berubah). Tanpa reka bentuk thumbnail, bina akan berhenti. Lapan video pertama kekal dengan thumbnail berasingan (`"thumbnail":"asing"` dalam `info.json`).
 
-Video baru: `videos/<id>/babak.txt` (nama babak + bilangan perkataan) dan `ganti.txt` (ejaan paparan), kemudian `python3 src/ambil.py <id> <hasil.json>`. Lakonan kongsi dalam `src/lakon.js`.
+Video baru: `videos/<id>/babak.txt` (nama babak + bilangan perkataan) dan `ganti.txt` (ejaan paparan), kemudian `python3 src/ambil.py <id> <hasil.json>`. Lakonan kongsi dalam `src/lakon.js`. Watak lawak (lipas, hamster, gigi, kabin kereta) dalam `src/haiwan.js`, rajah (senarai semak, dompet, makanan, anatomi) dalam `src/rajah.js`; dua-dua hanya import `lib.js`/`benda.js` supaya boleh dipakai dalam thumbnail.
+
+Tiga gaya video: **educate** (masalah, sebab, cara), **review** (kenali produk, fungsi, tip guna) dan **kacip** (cerita lawak tak masuk akal, produk jadi penyelamat).
 
 Suara dari luar (CapCut atau rakaman): `python3 src/jajar.py <id> <audio>` ganti langkah `ambil.py`; masa perkataan dicari sendiri (diuji pada 4 suara sedia ada: purata beza 0.05 hingga 0.08 saat).

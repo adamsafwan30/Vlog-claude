@@ -1,0 +1,11 @@
+hook 5
+poket 5
+senget 8
+saraf 7
+tiga 5
+satu 6
+dua 6
+nipis 5
+produk 6
+doktor 5
+cta 10

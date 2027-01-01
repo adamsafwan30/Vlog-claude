@@ -1,0 +1,12 @@
+hook 7
+tali 4
+lagu 3
+aircond 3
+burger 5
+minyak 4
+kampung 5
+produk 5
+sembur 9
+pindah 4
+angin 11
+cta 10

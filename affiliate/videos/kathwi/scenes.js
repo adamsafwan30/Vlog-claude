@@ -1,0 +1,25 @@
+import * as C from '/src/core.js';import{latar,kartu}from'/src/benda.js';import{gbr,pelekat,watak,penutup}from'/src/lakon.js';import{kabin}from'/src/haiwan.js';import{daun,bunga,kasut}from'/src/rajah.js';
+const {X,INK,cl,lerp,rg,S,E,hash,at,sh,rr,el,ln,txt,al,mix,hero,rays,confetti,badge,tag,W,st,end,cam,shot,note,bab,mula,sun,palm,cloud}=C;
+const IM=await gbr('kathwi'),B5=await gbr('kathwi5'),BJ={shirt:'#ffffff',stripe:'#d8a23a'},kecil=watak(BJ);
+const kilat=(x,y,s,k)=>{if(k>.01)at(x,y,s*k,.4,()=>sh('M0-60Q6-6 60 0Q6 6 0 60Q-6 6-60 0Q-6-6 0-60Z','#fff6c8',0))},kelip=(t,cx,cy,r,n=8)=>{for(let i=0;i<n;i++)kilat(cx+Math.cos(i*2.4)*r*(.7+hash(i)*.5),cy+Math.sin(i*2.4)*r*(.7+hash(i+3)*.5),.5+hash(i+5)*.6,Math.max(0,Math.sin(t*3+i*1.7)))};
+bab([['KENALI PRODUK','produk','segar'],['PILIH BAU KAU','segar','botol'],['REKA BENTUK','botol','letak'],['TIPS GUNA','letak','cta']]);
+/* 1 */
+shot(0,st('produk'),(t,l)=>{const a=W('hook',2)-.05,b=W('hook',4)-.05;cam(540,960,1+t*.012,0,()=>kabin(t,()=>{if(t>a-.1)at(750,960,S(t,a,.3)*1.15,0,()=>kasut(0,0,1,t));hero({x:330,y:1345,s:.72,t,...BJ,mouth:t>a?'wob':'smile',eye:t>a?'shut':'happy',skin:t>a?'#b9c07a':'#d79a6b',turn:.2,noLegs:1,shadow:0,L:t>a?[40,-520]:[-150,-330],R:t>a?[-10,-500]:[150,-330],lb:-1,rb:1})},{w:'#3f6fd8',plat:'BUSUK 1',goyang:t<a?1:0}));if(t<a)tag('MASUK KERETA...',540,350,104,'#fff',INK,S(t,.08,.25),-.04);else tag('BAU KASUT BOLA?!',540,350,104,'#ffe23d',INK,S(t,a+.1,.25)*(1+.015*Math.sin(t*18)),-.03)});
+/* 2 */
+shot(st('produk'),st('saiz'),(t,l)=>{const a=W('produk',1)-.05;cam(540,960,1+l*.015,0,()=>{rays('#2a1a4a','#38245f',t,540,820);pelekat(IM,540,840,640,S(l,.05,.4),0);kelip(t,540,820,440,12)});tag('KATHWI',540,330,150,'#d8a23a','#fff',S(t,a,.3),-.03);tag('MOUNTAIN FOREST',540,1150,80,'#fff',INK,S(t,W('produk',2)-.05,.3),.02);note('Gambar daripada listing penjual',1420)},1);
+/* 3 */
+shot(st('saiz'),st('lima'),(t,l)=>{const a=W('saiz',3)-.05;cam(540,960,1+l*.012,0,()=>{rays('#e8862e','#f19a47',t,540,820);pelekat(B5,540,800,820,S(l,.05,.35),Math.sin(t*2)*.025);kelip(t,540,800,420)});tag('WANGIAN KERETA',540,330,100,'#fff',INK,S(t,W('saiz',0)-.05,.3),-.03);tag('120 ML',810,1090,110,'#ff4d5a','#fff',S(t,a,.3),.05);note('Saiz ikut tajuk listing',1420)},1);
+/* 4 */
+shot(st('lima'),st('segar'),(t,l)=>{const a=W('lima',1)-.05;rays('#23305f','#2f3f7c',t,540,820);pelekat(IM,540,890,600,1);for(let i=0;i<5;i++){const x=540+([229,609,1009,1439,1879][i]-1072)*.437,y=890+([0,90,190,310,440][i]-686)*.437-50;at(x,y,S(t,a+i*.1,.25),0,()=>{sh(el(0,0,50),'#ffe23d',9);txt(i+1,0,2,64,INK)})}tag('5 PILIHAN BAU',540,350,124,'#ffe23d',INK,S(t,a,.3),-.03)});
+/* 5 kamera lalu setiap botol */
+const Q=[['segar',3,229,426,'FOREST AIR','#2f7d4a','SUASANA HUTAN'],['teh',2,1009,636,'WHITE TEA','#7fa06a','LEMBUT'],['bunga',2,609,528,'FLORAL VERSE','#e0809a','BUNGA'],['cuti',3,1879,870,'JOYFUL HOLIDAY','#ee8a2e','BERCUTI'],['bebas',2,1439,756,'FREE WILD','#2f5fb8','JIWA BEBAS']];
+shot(st('segar'),st('botol'),(t,l)=>{let n=0;Q.forEach((q,i)=>{if(t>=st(q[0]))n=i});const q=Q[n],p=Q[Math.max(0,n-1)],k=n?E(t,st(q[0]),st(q[0])+.45):1,cx=lerp(p[2],q[2],k),cy=lerp(p[3],q[3],k),c=mix(p[5],q[5],k),z=.68;
+  X.fillStyle=c;X.fillRect(-300,-300,1700,2600);X.fillStyle=mix(c,'#ffffff',.16);X.fill(el(540,820,650));
+  al(k,()=>{for(let i=0;i<12;i++){const f=(t*.16+hash(i+n*9))%1,x=60+hash(i*3+n)*960+Math.sin(t*2+i)*40,y=480+f*1500,s=.8+hash(i)*.6;if(n===0)daun(x,y,s,t+i,'#8fd66b');if(n===1)daun(x,y,s*.9,t+i,'#d9ecb8');if(n===2)bunga(x,y,s,i%2?'#ffd0dd':'#ffffff',t+i);if(n===4&&i<7)ln(`M${x-50} ${y*.5+300}q25-34 50 0q25-34 50 0`,'#fff',13)}if(n===3){sun(890,620,.55,t);palm(90,1260,.9,t);palm(1010,1330,.8,t)}if(n===4)cloud(200,640,1.1),cloud(880,560,1.3)});
+  pelekat(IM,540-(cx-1072)*z,840-(cy-686)*z,1372*z,1,0,9);kelip(t,540,800,380,6);
+  tag(q[6]+'?',540,350,96,'#fff',INK,S(t,st(q[0])+.08,.25),-.03);tag(q[4],540,1170,n===3?92:108,'#ffe23d',INK,S(t,W(q[0],q[1])-.05,.28),.02);kecil(t,{y:1845,s:.5,mouth:'grin',eye:'happy'});note('Ikut nama pada botol. Bau sebenar ikut citarasa kau',1890)},1);
+/* 6 */
+shot(st('botol'),st('letak'),(t,l)=>{const a=W('botol',3)-.05;cam(540,960,1+l*.02,0,()=>{rays('#2a1a4a','#38245f',t,540,820);pelekat(B5,540,830,880,S(l,.05,.35),Math.sin(t*1.5)*.03);kelip(t,540,820,430,14)});tag('CANTIK!',540,330,150,'#d8a23a','#fff',S(t,a,.3),-.04);tag('MACAM HIASAN',540,1160,84,'#fff',INK,S(t,W('botol',5)-.05,.3),.02)},1);
+/* 7 */
+shot(st('letak'),st('cta'),(t,l)=>{const a=W('letak',2)-.05,b=W('letak',7)-.05;cam(540,960,1.02,0,()=>{latar('#1c9e8f','#25b6a4');const p=S(t,a,.3),q=S(t,b,.3);kartu(285,850,450,580,p);kartu(795,850,450,580,q);if(p>0)at(285,790,p,0,()=>{pelekat(B5,0,-50,260,1,0,7);sh(rr(-190,84,380,28,10),'#c98a4b',9);txt('TEMPAT RATA',0,205,64,INK)});if(q>0)at(795,790,q,0,()=>{sun(70,-110,.5,t);pelekat(B5,-60,20,200,1,0,7);txt('PANAS TERIK',0,205,64,INK)});kecil(t,{y:1830})});tag('LETAK BETUL-BETUL',540,390,94,'#fff',INK,S(l,.05,.3),-.03);badge('v',465,590,S(t,a+.3));badge('x',975,590,S(t,b+.3));note('Tips umum. Ikut juga arahan pada botol',1890)},1);
+penutup(B5,800,'#2a1a4a','#3d2868',{shirt:'#d8a23a',stripe:'#ffffff'});mula();

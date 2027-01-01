@@ -1,0 +1,10 @@
+hook 10
+apa 10
+makan 10
+tiga 7
+satu 6
+dua 3
+farmasi 14
+produk 9
+ubat 4
+cta 10

@@ -1,0 +1,7 @@
+for i in["poket","senget","saraf","tiga","satu","dua","nipis","produk","doktor","cta"]:add(sfx,whoosh(),S(i)-.1,.5)
+add(sfx,buzz(),W("hook",1),.17);add(sfx,thud(),W("hook",1),.6);add(sfx,pop(420),W("poket",2),.45);add(sfx,squeak(.5),W("senget",1),.25);add(sfx,buzz(),W("senget",5)+.3,.13)
+add(sfx,thud(),W("saraf",4),.6);add(sfx,buzz(),W("saraf",5),.13);add(sfx,pop(),W("tiga",1),.4)
+for k in range(5):add(sfx,pop(480+k*50),W("satu",2)+k*.15,.25)
+add(sfx,ding(),W("satu",2)+1.3,.14);add(sfx,pop(),W("dua",0),.35);add(sfx,ding(),W("dua",5)+.2,.14)
+add(sfx,buzz(),S("nipis")+.5,.1);add(sfx,ding(),W("nipis",4)+.3,.14);add(sfx,thud(),W("produk",3),.5);add(sfx,ding(),W("produk",3)+.1,.18);add(sfx,pop(),W("doktor",3),.4)
+add(sfx,pop(),W("cta",1),.35);add(sfx,pop(620),W("cta",4),.35);add(sfx,ding(),W("cta",7),.18)

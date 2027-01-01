@@ -1,0 +1,12 @@
+hook|Masuk 0.08 kereta, 0.48 bau 1.36 macam 1.72 kasut 2.16 bola? 2.44|3.04
+produk|Kenalkan, 3.413 KATHWI 4.08 Mountain 4.56 Forest. 5.04|5.68
+saiz|Wangian 5.84 kereta, 6.24 botol 6.8 seratus 7.2 dua 7.68 puluh 7.84 mililiter. 8.08|8.8
+lima|Ada 8.96 lima 9.2 pilihan 9.52 bau. 9.92|10.36
+segar|Suka 10.56 suasana 10.88 hutan? 11.24 Forest 11.92 Air. 12.4|12.8
+teh|Suka 12.96 lembut? 13.24 White 13.92 Tea. 14.24|14.64
+bunga|Suka 14.8 bunga? 15.16 Floral 15.68 Verse. 16.32|16.68
+cuti|Rasa 16.8 nak 17.12 bercuti? 17.28 Joyful 18 Holiday. 18.48|19.12
+bebas|Jiwa 19.28 bebas? 19.6 Free 20.32 Wild. 20.64|21.2
+botol|Botol 21.36 dia 21.8 pun 22 cantik, 22.16 macam 23.04 hiasan 23.28 dalam 23.733 kereta. 23.92|24.48
+letak|Letak 24.84 di 25 tempat 25.12 rata, 25.4 dan 26.08 jauhkan 26.24 daripada 26.8 matahari 27.16 terik. 27.6|28.16
+cta|Tekan 28.24 beg 28.48 kuning 28.68 untuk 29.04 tengok 29.28 harga, 29.64 dan 30.16 simpan 30.32 video 30.84 ni! 31.04|31.44

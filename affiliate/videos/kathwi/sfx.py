@@ -1,0 +1,7 @@
+for i in["produk","saiz","segar","botol","letak","cta"]:add(sfx,whoosh(),S(i)-.1,.5)
+add(sfx,pop(),.1,.4);add(sfx,splat(),W("hook",2),.5);add(sfx,buzz(),W("hook",4),.15)
+add(sfx,ding(),W("produk",1),.2);add(sfx,thud(),W("produk",1),.5);add(sfx,pop(),W("produk",2),.35);add(sfx,pop(),W("saiz",3),.45)
+for k in range(5):add(sfx,pop(420+k*70),W("lima",1)+k*.1,.4)
+for s,k in[("segar",3),("teh",2),("bunga",2),("cuti",3),("bebas",2)]:add(sfx,air(.35),S(s),.35);add(sfx,ding(),W(s,k),.14)
+add(sfx,ding(),W("botol",3),.2);add(sfx,pop(),W("botol",5),.35);add(sfx,pop(),W("letak",2),.4);add(sfx,ding(),W("letak",2)+.3,.13);add(sfx,buzz(),W("letak",7)+.3,.12)
+add(sfx,pop(),W("cta",1),.35);add(sfx,pop(620),W("cta",4),.35);add(sfx,ding(),W("cta",7),.18)

@@ -1,0 +1,8 @@
+hook 9
+produk 5
+set 15
+port 6
+empat 9
+gan 10
+ingat 8
+cta 10

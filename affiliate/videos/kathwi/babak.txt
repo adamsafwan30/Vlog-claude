@@ -1,0 +1,12 @@
+hook 6
+produk 4
+saiz 7
+lima 4
+segar 5
+teh 4
+bunga 4
+cuti 5
+bebas 4
+botol 8
+letak 9
+cta 10

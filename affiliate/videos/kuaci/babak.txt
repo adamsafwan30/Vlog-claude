@@ -1,0 +1,10 @@
+hook 8
+kupas 5
+kulit 4
+jiran 5
+hamster 7
+produk 8
+balang 4
+buang 5
+garam 8
+cta 10

@@ -1,0 +1,8 @@
+for i in["apa","makan","tiga","satu","dua","farmasi","produk","ubat","cta"]:add(sfx,whoosh(),S(i)-.1,.5)
+add(sfx,pop(),W("hook",3),.5);add(sfx,squeak(.3),W("hook",7),.25);add(sfx,ding(),W("apa",2),.14)
+for k,i in enumerate([5,6,8]):add(sfx,pop(460+k*90),W("apa",i),.4)
+for k,i in enumerate([4,5,6,8]):add(sfx,pop(440+k*70),W("makan",i),.4)
+add(sfx,pop(),W("tiga",4),.4);add(sfx,click(),W("satu",1),1);add(sfx,ding(),W("satu",5)+.3,.14);add(sfx,pop(),W("dua",1),.4);add(sfx,pop(),W("farmasi",0),.4)
+add(sfx,pop(640),W("farmasi",8),.4);add(sfx,pop(700),W("farmasi",12),.4);add(sfx,thud(),W("produk",2),.5);add(sfx,ding(),W("produk",2)+.1,.18);add(sfx,pop(),W("produk",5),.4)
+add(sfx,ding(),W("ubat",1),.13);add(sfx,thud(),W("ubat",2),.5)
+add(sfx,pop(),W("cta",1),.35);add(sfx,pop(620),W("cta",4),.35);add(sfx,ding(),W("cta",7),.18)
