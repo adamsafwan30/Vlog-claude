@@ -10,7 +10,7 @@
 | kmtf05 | KEELAT Mini Turbo Fan KMTF05 | siap edit; angka 130000Pa dalam listing tak disebut (sedutan tak boleh lebih tekanan atmosfera) |
 | timi3c | MEOKO TIMI3C trimmer bulu hidung | siap edit |
 | kci03 | KEELAT KCI03 pam tayar | siap edit |
-| clearwash2 | ServAuto ClearWash, cerita lucu + tips (versi kedua; versi pertama dalam `cermin-kereta/`) | siap edit, menunggu kelulusan sebelum masuk Drive |
+| clearwash2 | ServAuto ClearWash, cerita lucu + tips (versi kedua; versi pertama dalam `cermin-kereta/`) | siap edit, diluluskan |
 | wipera | Wiper NAKAMICHI NRD10, versi A (kenapa kau perlu beli) | siap edit |
 | wiperb | Wiper NAKAMICHI NRD10, versi B (mula dengan masalah) | siap edit |
 | lipas | Ubat lipas kereta Rapid Killer, gaya kacip | siap edit |
@@ -39,6 +39,6 @@
 
 Video baru: `videos/<id>/babak.txt` (nama babak + bilangan perkataan) dan `ganti.txt` (ejaan paparan), kemudian `python3 src/ambil.py <id> <hasil.json>`. Lakonan kongsi dalam `src/lakon.js`. Watak lawak (lipas, hamster, gigi, kabin kereta) dalam `src/haiwan.js`, rajah (senarai semak, dompet, makanan, anatomi) dalam `src/rajah.js`; dua-dua hanya import `lib.js`/`benda.js` supaya boleh dipakai dalam thumbnail.
 
-Tiga gaya video: **educate** (masalah, sebab, cara), **review** (kenali produk, fungsi, tip guna) dan **kacip** (cerita lawak tak masuk akal, produk jadi penyelamat).
+Dua gaya untuk video baru: **educate** (informatif dengan tips) dan **cerita** (cerita rekaan pendek yang lucu sikit, santai, boleh ada tips; contoh `clearwash2`). Panjang: pendek sikit daripada 60 saat `clearwash2`. Gaya kacip dan hook "kenapa anda perlu beli produk ni" tak dipakai lagi; video lama kekal.
 
 Suara dari luar (CapCut atau rakaman): `python3 src/jajar.py <id> <audio>` ganti langkah `ambil.py`; masa perkataan dicari sendiri (diuji pada 4 suara sedia ada: purata beza 0.05 hingga 0.08 saat).
