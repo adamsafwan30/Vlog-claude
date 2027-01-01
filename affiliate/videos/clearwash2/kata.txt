@@ -1,0 +1,17 @@
+hook|Pada 0.069 suatu 0.32 malam, 0.64 Ali 1.36 drive 1.68 balik 2.08 kampung. 2.32|2.8
+hujan|Tiba-tiba, 3.3 hujan 4 renyai! 4.44|5.12
+wiper|Ali 5.36 pun 5.68 buka 5.8 wiper. 6.04 Eh, 6.8 makin 7.2 kabur 7.52 pulak! 8|8.52
+lap|Dia 8.8 lap 8.96 dari 9.16 dalam. 9.4 Kabur. 10.16 Dia 11.12 lap 11.28 cermin 11.44 mata 11.72 dia. 12.12 Pun 12.56 kabur! 12.84|13.44
+singgah|Ali 13.68 pun 14 berhenti 14.16 kat 14.64 stesen 14.84 minyak. 15.2|15.84
+mak|Mak 15.88 dia 16.08 telefon. 16.28 Dah 17.04 sampai 17.2 mana, 17.44 Ali? 17.893|18.08
+jawab|Entahlah 18.96 mak, 19.72 Ali 20.32 pun 20.56 tak 20.68 nampak! 20.88|21.28
+pakcik|Pak 21.6 cik 21.8 stesen 22 tengok, 22.36 terus 23 gelak. 23.36|23.84
+minyak|Ni 24.08 minyak 24.32 jalan, 24.68 nak. 25.467 Dah 25.84 melekat 26 kat 26.56 cermin. 26.72|27.2
+tips|Pak 27.52 cik 27.76 pun 28.04 bagi 28.24 tiga 28.56 tips. 28.88|29.48
+satu|Satu, 29.68 jangan 30.56 wiper 30.88 masa 31.36 cermin 31.68 kering. 32 Sembur 32.56 dulu. 32.96|33.52
+dua|Dua, 33.76 air 34.48 paip 34.8 je 35.12 tak 35.24 cukup. 35.44 Air 36.16 mana 36.48 nak 36.72 bercampur 36.88 dengan 37.253 minyak! 37.44|38
+tiga|Tiga, 38.227 guna 38.88 pencuci 39.2 cermin 39.6 kereta, 39.92 macam 40.56 ClearWash 40.88 ni. 41.48|41.76
+tuang|Tak 42.034 payah 42.16 bancuh. 42.427 Terus 43.12 tuang 43.52 dalam 43.84 tangki 44.04 wiper. 44.32|44.88
+cuba|Ali 45.12 pun 45.44 cuba. 45.6 Sembur, 46.32 wiper, 47.12 baru 47.84 nampak 48.2 jalan! 48.56|49.08
+rumah|Nampak 49.92 jalan, 50.32 nampak 50.96 simpang. 51.44 Nampak 52.32 juga, 52.8 dia 53.36 dah 53.493 terlepas 53.68 rumah 54.32 mak 54.56 dia! 54.84|55.12
+cta|Tekan 55.36 beg 55.68 kuning 55.88 untuk 56.24 tengok 56.48 harga, 56.92 dan 57.4 simpan 57.6 video 58.16 ni! 58.44|58.8

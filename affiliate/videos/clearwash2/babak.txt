@@ -1,0 +1,17 @@
+hook 7
+hujan 3
+wiper 8
+lap 12
+singgah 6
+mak 7
+jawab 6
+pakcik 6
+minyak 8
+tips 6
+satu 8
+dua 12
+tiga 9
+tuang 8
+cuba 8
+rumah 12
+cta 10

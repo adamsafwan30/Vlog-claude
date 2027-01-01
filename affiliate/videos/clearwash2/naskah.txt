@@ -1,0 +1,17 @@
+hook|[warmly] Pada suatu malam, Ali drive balik kampung.
+hujan|[surprised] Tiba-tiba, hujan renyai!
+wiper|Ali pun buka wiper. Eh, makin kabur pulak!
+lap|[curious] Dia lap dari dalam. Kabur. Dia lap cermin mata dia. Pun kabur!
+singgah|Ali pun berhenti kat stesen minyak.
+mak|Mak dia telefon. Dah sampai mana, Ali?
+jawab|[laughs] Entahlah mak, Ali pun tak nampak!
+pakcik|Pak cik stesen tengok, terus gelak.
+minyak|[warmly] Ni minyak jalan, nak. Dah melekat kat cermin.
+tips|Pak cik pun bagi tiga tips.
+satu|Satu, jangan wiper masa cermin kering. Sembur dulu.
+dua|Dua, air paip je tak cukup. Air mana nak bercampur dengan minyak!
+tiga|[excited] Tiga, guna pencuci cermin kereta, macam Clear Wash ni.
+tuang|[warmly] Tak payah bancuh. Terus tuang dalam tangki wiper.
+cuba|[excited] Ali pun cuba. Sembur, wiper, baru nampak jalan!
+rumah|[laughs] Nampak jalan, nampak simpang. Nampak juga, dia dah terlepas rumah mak dia!
+cta|[excited] Tekan beg kuning untuk tengok harga, dan simpan video ni!
